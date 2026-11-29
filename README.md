@@ -64,7 +64,7 @@ Validado contra **SoccerTrack v2**, un dataset con posiciones reales de cada jug
 
 <p align="center"><img src=".github/assets/modelo-negocio.png" alt="Business Model Canvas de FUT.AI" width="100%"></p>
 
-Tres planes cobrados en línea con Webpay Plus (valores de prueba, en CLP): **por partido $19.990**, **temporada $149.990** y **club $349.990**.
+Tres planes de suscripción mensual, en dólares y sin impuestos: **Filiales US$300** (categoría juvenil), **Primera US$1.350** (primer equipo) y **Club completo US$2.550** (primer equipo y 4 categorías juveniles). La plataforma los cobra en línea con Webpay Plus, por el equivalente en pesos.
 
 ## Tecnologías
 
